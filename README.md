@@ -11,7 +11,7 @@ Official production repository for **Shree Ram Enterprises**, a premier home app
 - **Primary Phone / Helpline:** [+91 9604064825](tel:9604064825)
 - **WhatsApp Booking:** [+91 9604064825](https://wa.me/919604064825)
 - **Email:** [pabuj1981@gmail.com](mailto:pabuj1981@gmail.com)
-- **Workshop & Office:** Shop no. 2, Akshay Sangam Apartment, Sinhgad Rd, above Rohan Wines, Dhayari Phata, Pune, Maharashtra 411041
+- **Workshop & Office:** Shop No. 7, Maitri Vishawa Apartment, Karvenagar, Pune - 400 052
 - **Working Hours:** 7 Days a week (8:30 AM – 9:30 PM)
 - **Coverage Hubs:** Sinhgad Road, Dhayari Phata, Vadgaon Budruk, Warje, Kothrud, Katraj, Ambegaon, Narhe, Karve Nagar, Bibvewadi, Swargate, Deccan, Baner, Wakad, Hinjewadi, Hadapsar, and PCMC.
 
